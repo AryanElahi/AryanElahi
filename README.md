@@ -11,10 +11,10 @@ I build AI products with LLMs and data. My rule: use an LLM only where it adds v
 - **Teaching:** TA for the LLM course at Tehran Data (University of Tehran)
 
 ### Recent results (2026)
-- 🏅 ** 8th of 60 teams**, Kerman Motor DMS-02 AI Challenge: camera-free driver state monitoring in 72 hours, team lead → [camera-free-driver-monitoring](https://github.com/AryanElahi/camera-free-driver-monitoring)
 - 🥈 **2nd**, Iran AI Factory Hackathon: Sarnakh, an LLM copilot for B2B sales → [NafisNakh-Hacketon](https://github.com/AryanElahi/NafisNakh-Hacketon)
 - 🥉 **3rd**, TOGA (MAPNA Group) Data Science Competition: NCR resolution-time prediction → [toga-ncr-rework-prediction](https://github.com/AryanElahi/toga-ncr-rework-prediction)
 - 🥉 **3rd (team)**, PolyhaQ, Iran's first quantum computing event → [polyhaq-cv-dj](https://github.com/AryanElahi/polyhaq-cv-dj)
+- 🏅 ** 8th of 60 teams**, Kerman Motor DMS-02 AI Challenge: camera-free driver state monitoring in 72 hours, team lead → [camera-free-driver-monitoring](https://github.com/AryanElahi/camera-free-driver-monitoring)
 
 ### Selected projects
 | Project | What it is |
